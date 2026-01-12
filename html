@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arian Mobile Store - Premium Catalog</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #FFD700;
+            color: #003366;
+            padding-bottom: 50px;
+        }
+
+        header {
+            background: #003366;
+            color: #FFD700;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .logo-3d {
+            font-family: 'Bebas Neue', cursive;
+            font-size: clamp(45px, 12vw, 80px);
+            letter-spacing: 5px;
+            text-shadow: 3px 3px 0px rgba(0,0,0,0.2);
+            margin-bottom: 10px;
+        }
+
+        .promo-pill {
+            background: #FFD700;
+            color: #003366;
+            padding: 8px 25px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 14px;
+            text-transform: uppercase;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 30px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+        }
+
+        /* ပုံတွေ သေချာပေါ်ဖို့ ပြင်ထားတဲ့အပိုင်း */
+        .phone-img {
+            width: 100%;
+            height: 250px;
+            object-fit: contain;
+            margin-bottom: 20px;
+            /* ပုံတွေ ကြွတက်နေအောင် Shadow ထည့်ထားတယ် */
+            filter: drop-shadow(0 15px 15px rgba(0,0,0,0.2));
+        }
+
+        .model-name {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .description {
+            font-size: 13px;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 15px;
+            height: 50px;
+        }
+
+        .price-label { font-size: 12px; color: #888; display: block; }
+        
+        .price-value {
+            font-size: 24px;
+            font-weight: 700;
+            color: #e63946;
+            display: block;
+            margin-bottom: 20px;
+        }
+
+        .buy-btn {
+            background: #003366;
+            color: #fff;
+            text-decoration: none;
+            padding: 14px 0;
+            border-radius: 15px;
+            display: block;
+            font-weight: 600;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .buy-btn:hover {
+            background: #00509d;
+            box-shadow: 0 5px 15px rgba(0,80,157,0.4);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 30px;
+        }
+
+        .socials a {
+            font-size: 32px;
+            color: #003366;
+            margin: 0 15px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .copyright { font-size: 12px; margin-top: 15px; opacity: 0.8; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="logo-3d">ARIAN STORE</h1>
+        <span class="promo-pill">8K Quality  Original Products</span>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <img src="https://www.apple.com/newsroom/images/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/article/Apple-iPhone-15-Pro-lineup-230912_inline.jpg.large.jpg" alt="iPhone 15 Pro Max" class="phone-img">
+            <h3 class="model-name">iPhone 15 Pro Max</h3>
+            <p class="description">Titanium Grade 5 ခိုင်ခံ့မှုနဲ့အတူ အဆင့်မြင့်ဆုံး A17 Pro Chip ပါဝင်ပါတယ်</p>
+            <span class="price-label">စတင်ရောင်းဈေး</span>
+            <span class="price-value">5,800,000 MMK</span>
+            <a href="#" class="buy-btn">အခုပဲ မှာယူမည်</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.samsung.com/is/image/samsung/p6pim/mm/2401/gb/sm-s928bztgmme/sm-s928bztgmme-600-600-png" alt="Samsung S24 Ultra" class="phone-img">
+            <h3 class="model-name">Samsung S24 Ultra</h3>
+            <p class="description">Galaxy AI ပါဝင်လာလို့ ဘာသာပြန်တာကအစ ဓာတ်ပုံပြင်တာအဆုံး စမတ်ကျစေရမယ်</p>
+            <span class="price-label">စတင်ရောင်းဈေး</span>
+            <span class="price-value">4,950,000 MMK</span>
+            <a href="#" class="buy-btn">အခုပဲ မှာယူမည်</a>
+        </div>
+
+        <div class="card">
+            <img src="https://i02.appmifile.com/835_operator_sg/25/02/2024/761e0176d05f3195650130f14068305c.png" alt="Xiaomi 14 Ultra" class="phone-img">
+            <h3 class="model-name">Xiaomi 14 Ultra</h3>
+            <p class="description">Leica Optics ပါဝင်လို့ Professional ကင်မရာတစ်လုံးလို ရုပ်ထွက်အကြည်ဆုံးရစေမယ်</p>
+            <span class="price-label">စတင်ရောင်းဈေး</span>
+            <span class="price-value">3,850,000 MMK</span>
+            <a href="#" class="buy-btn">အခုပဲ မှာယူမည်</a>
+        </div>
+
+        <div class="card">
+            <img src="https://lh3.googleusercontent.com/9SOfW7Xo08X7Vl1H2fA-I8W_vL1kG0U4lO9Y3zS-1X7E6U5Y6zY-6A1I2E3G-4H=w1000" alt="Pixel 8 Pro" class="phone-img">
+            <h3 class="model-name">Google Pixel 8 Pro</h3>
+            <p class="description">Google ရဲ့ အကောင်းဆုံး AI Features တွေနဲ့ ဓာတ်ပုံတွေကို လှပအောင် ဖန်တီးပေးမှာပါ</p>
+            <span class="price-label">စတင်ရောင်းဈေး</span>
+            <span class="price-value">3,200,000 MMK</span>
+            <a href="#" class="buy-btn">အခုပဲ မှာယူမည်</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="socials">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p class="copyright"> 2026 Arian Mobile Store. Developed by Arian.</p>
+    </footer>
+
+</body>
+</html>
+
